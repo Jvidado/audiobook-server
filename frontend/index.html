@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Audiobook Server – Local Test</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>My Audiobooks</h1>
+    <div id="userControls">
+      <span id="usernameDisplay"></span>
+      <button id="logoutBtn">Logout</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="library" class="library"></section>
+
+    <div class="player">
+      <h3 id="currentTitle">Select a book</h3>
+      <audio id="audioPlayer" controls></audio>
+    </div>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
